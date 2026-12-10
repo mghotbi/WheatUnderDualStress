@@ -16,7 +16,7 @@
 <img alt="Raw data" src="https://img.shields.io/badge/raw%20reads-NCBI%20SRA-205880?style=flat-square&logo=ncbi&logoColor=white">
 </p>
 
-<img src="figures/preview/GraphicalAbstract.png" alt="Graphical abstract" width="860">
+<img src="GraphicalAbstract.png" alt="Graphical abstract" width="860">
 
 </div>
 
