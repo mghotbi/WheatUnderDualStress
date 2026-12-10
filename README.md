@@ -2,7 +2,7 @@
 
 # Wheat Rhizosphere Under Dual Stress
 
-### Microbial and spatial reorganization of wheat rhizosphere functioning under combined drought and heat across crop rotation histories
+### Microbial and spatial reorganization of wheat rhizosphere under combined drought and heat across crop rotation histories
 
 <p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white">
